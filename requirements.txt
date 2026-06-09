@@ -1,0 +1,16 @@
+# Web Framework & Server
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6  # Required for video file uploads
+
+# Generative AI & Environment
+google-generativeai==0.3.2
+python-dotenv==1.0.1  # For secure API key management
+
+# Transcription & Media Handling
+whisperx==3.1.1
+yt-dlp==2023.12.30  # For downloading YouTube/Shorts audio
+
+# Data Processing
+pydantic==2.6.1
+requests==2.31.0

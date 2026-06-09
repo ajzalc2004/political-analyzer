@@ -1,0 +1,20 @@
+# Secrets and Credentials
+.env
+key.env
+*.env
+*cookies*
+instagram_cookies.txt
+instagram_cookies.txt.backup
+
+# Python Environments and Caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# JavaScript / Node (Just in case)
+node_modules/
+dist/
+
+# Leftover gitignore backups
+og..gitignore
